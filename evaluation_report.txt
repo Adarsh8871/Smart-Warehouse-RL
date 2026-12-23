@@ -1,0 +1,7 @@
+SMART WAREHOUSE ROBOT - EVALUATION REPORT
+-----------------------------------------
+Total Episodes: 10
+Successful Deliveries: 10
+Success Rate: 100.0%
+Average Steps: 26.0
+Average Reward: 124.0
