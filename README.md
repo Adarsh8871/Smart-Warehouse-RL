@@ -92,3 +92,17 @@ The project generates three performance graphs:
 - steps_graph.png
 - reward_graph.png
 - training_performance.png
+  
+- ## Project Performance Graphs
+
+### Training Performance
+![Training Performance](training_performance.png)
+
+### Success Rate
+![Success Rate](success_rate.png)
+
+### Steps Graph
+![Steps Graph](steps_graph.png)
+
+### Reward Graph
+![Reward Graph](reward_graph.png)
